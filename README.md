@@ -116,6 +116,8 @@ see AIM Academy above - Great science options; guided labs are often included, u
 
 [Physics the Waldorf Way](https://www.waldorfpublications.org/products/physics-the-waldorf-way-grades-6-8) - This is a middle school guide, but it's a great source for hands-on physics demonstrations.
 
+[Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Free browser-based physics bridge-building simulation with timber, rope, iron, and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox, and a level editor; no sign-up or installation needed.
+
 ### Environmental Science
 
 [Bozeman Science AP Environmental Science](https://www.bozemanscience.com/ap-environmental-science) - Good supplement for reviewing concepts before the exam.
