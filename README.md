@@ -65,6 +65,7 @@ This flexibility allows you to do things like: use accelerated coursework for ju
 [Poetry Foundation](https://www.poetryfoundation.org) - Variety of subscriptions to supplement lit class.
 
 [How to Read Literature Like a Professor](https://mseffie.com/assignments/professor/professor.html) - Study this one the summer before 9th grade and the rest of your English classes will be easier.
+[Library of Alexandria](https://libraryofalexandria.com/pages/teacher-packs) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial; free teacher packs and reading lists for literature study.
 
 ## Science
 
