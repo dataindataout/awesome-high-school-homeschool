@@ -80,6 +80,8 @@ see AIM Academy above - Great science options; guided labs are often included, u
 
 [Journal of Emerging Investigators](https://emerginginvestigators.org) - Resources and opportunities to be published before college.
 
+[Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
+
 ### Biology
 
 [Thinkwell](https://www.thinkwell.com/products/biology) - Video-based study supplement to biology etc. concepts; need to add labs.
